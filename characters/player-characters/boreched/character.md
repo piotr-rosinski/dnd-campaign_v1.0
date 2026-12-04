@@ -1,9 +1,9 @@
 # Boreched – karta bohatera
 
-- **ID:** boreched
+- **ID:** Boreched
 - **Gracz:** Do ustalenia
-- **Kin (gatunek):** Do ustalenia
-- **Profesja:** Do ustalenia
+- **Kin (gatunek):** WILKOLUD
+- **Profesja:** Mag
 - **Koncepcja:** Do ustalenia
 - **Archetyp / rola:** Do ustalenia
 - **Status:** Karta robocza – etap tworzenia postaci Dragonbane
