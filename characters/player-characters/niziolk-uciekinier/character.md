@@ -4,26 +4,36 @@
 - **Gracz:** 2
 - **Imię:** Terbek
 - **Gatunek:** Niziołek
-- **Klasa:** Łotrzyk
-- **Podklasa:** Do ustalenia
-- **Poziom:** 1
-- **Tło:** Do ustalenia
-- **Koncepcja:** Cień z przeszłością
-- **Archetyp / rola:** Złodziej z ulicy
-- **Pochodzenie fabularne:** Uciekinier
-- **Status:** Karta robocza – etap tworzenia postaci
+- **Profesja:** Złodziej
+- **Wiek:** Młody
+- **Status:** Karta robocza – etap tworzenia postaci (Dragonbane)
 
-## Atrybuty i statystyki
+## Atrybuty
 
-Do uzupełnienia podczas mechanicznego tworzenia postaci.
+Wyniki początkowe z rzutów 4k6 (odrzucono najniższą kość), przed modyfikacją wieku:
 
-## Umiejętności, biegłości i wyposażenie
+| Cecha | Wynik początkowy | Modyfikacja wieku | Wartość końcowa |
+|---|---:|---:|---:|
+| SIŁ | 13 | — | **13** |
+| KON | 14 | +1 | **15** |
+| ZRC | 15 | +1 | **16** |
+| INT | 15 | — | **15** |
+| DET | 11 | — | **11** |
+| CHA | 10 | — | **10** |
 
-Do uzupełnienia.
+**Wiek młody:** +1 do KON i ZRC. Przydział wartości cech zatwierdzony przez gracza.
+
+## Statystyki pochodne
+
+Do wyliczenia na podstawie cech i zasad Dragonbane.
+
+## Umiejętności, specjalności i wyposażenie
+
+Do uzupełnienia podczas dalszego tworzenia mechaniki postaci.
 
 ## Zaklęcia i cechy
 
-Do uzupełnienia zgodnie z D&D 5e (2024).
+Nie dotyczy na obecnym etapie tworzenia Złodzieja; do uzupełnienia, jeśli zasady postaci będą tego wymagać.
 
 ## Osobowość i motywacje
 
@@ -59,3 +69,4 @@ Do uzupełnienia.
 |---|---|
 | 2026-12-04 | Utworzono roboczą kartę na podstawie ustaleń podczas tworzenia postaci. |
 | 2026-12-04 | Uzupełniono imię, historię, osobowość, motywacje, wygląd i charakterystyczne przedmioty. |
+| 2026-12-04 | Dodano cechy Terbeka w Dragonbane: SIŁ 13, KON 15, ZRC 16, INT 15, DET 11, CHA 10; uwzględniono modyfikacje wieku młodego (+1 KON, +1 ZRC). |
