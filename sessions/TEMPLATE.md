@@ -1,6 +1,8 @@
 # Sesja NNN – tytuł
 
+- ID przygody:
 - Data:
+- Drużyna:
 - Uczestnicy:
 - Poziom bohaterów:
 - Miejsce rozpoczęcia:
@@ -26,6 +28,6 @@
 
 ## Zmiany do naniesienia w archiwum
 
-- [ ] Karty postaci
-- [ ] Świat i lokacje
-- [ ] Zadania i historia
+- [ ] Karty postaci (trwałe zmiany)
+- [ ] Dokumenty świata (jeśli odkrycie jest wspólne)
+- [ ] Zadania tej przygody
