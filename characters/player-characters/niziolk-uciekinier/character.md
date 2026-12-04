@@ -25,9 +25,43 @@ Wyniki początkowe z rzutów 4k6 (odrzucono najniższą kość), przed modyfikac
 
 ## Statystyki pochodne
 
-Do wyliczenia na podstawie cech i zasad Dragonbane.
+| Statystyka | Wartość |
+|---|---:|
+| Wytrzymałość (WT) | **15** |
+| Siła Woli (SW) | **11** |
+| Szybkość | **12 m/rundę** |
+| Modyfikator obrażeń SIŁ | **+k4** |
+| Modyfikator obrażeń ZRC | **+k4** |
+| Obciążenie | **7 przedmiotów** |
 
-## Umiejętności, specjalności i wyposażenie
+## Umiejętności i specjalności
+
+Terbek wybrał sześć specjalności z listy profesji Złodzieja oraz dwie dowolne. Poziom początkowy specjalności wynosi dwukrotność podstawy.
+
+| Specjalność | Cecha | Podstawa | Poziom początkowy |
+|---|---|---:|---:|
+| Akrobacje | ZRC | 7 | **14** |
+| Noże | ZRC | 7 | **14** |
+| Skradanie | ZRC | 7 | **14** |
+| Uniki | ZRC | 7 | **14** |
+| Zwinne palce | ZRC | 7 | **14** |
+| Czujność | INT | 6 | **12** |
+| Języki obce | INT | 6 | **12** |
+| Kusze | ZRC | 7 | **14** |
+
+**Sześć specjalności profesji Złodzieja:** Akrobacje, Noże, Skradanie, Uniki, Zwinne palce, Czujność.
+
+**Dwie dowolne specjalności:** Języki obce, Kusze.
+
+Pozostałe podstawy umiejętności wynikające z cech:
+- SIŁ 13: **6**
+- KON 15: **6**
+- ZRC 16: **7**
+- INT 15: **6**
+- DET 11: **5**
+- CHA 10: **5**
+
+## Wyposażenie
 
 Do uzupełnienia podczas dalszego tworzenia mechaniki postaci.
 
@@ -70,3 +104,5 @@ Do uzupełnienia.
 | 2026-12-04 | Utworzono roboczą kartę na podstawie ustaleń podczas tworzenia postaci. |
 | 2026-12-04 | Uzupełniono imię, historię, osobowość, motywacje, wygląd i charakterystyczne przedmioty. |
 | 2026-12-04 | Dodano cechy Terbeka w Dragonbane: SIŁ 13, KON 15, ZRC 16, INT 15, DET 11, CHA 10; uwzględniono modyfikacje wieku młodego (+1 KON, +1 ZRC). |
+| 2026-12-04 | Uzupełniono statystyki pochodne oraz osiem wybranych specjalności: Akrobacje, Noże, Skradanie, Uniki, Zwinne palce, Czujność, Języki obce i Kusze. |
+| 2026-12-04 | Zapisano podstawy i poziomy początkowe wybranych specjalności. |
