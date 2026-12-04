@@ -65,12 +65,14 @@ Wartości powstały z rzutów 4k6 (odrzucenie najniższej kości), a następnie 
   - **Czyściwo:** sprząta pomieszczenie, usuwa kurz i brud, a przedmioty trafiają na swoje miejsce.
   - **Kuchcik:** natychmiast przygotowuje jedzenie; nie wymaga testu Przetrwania.
   - **Trele:** przez jeden kwadrans otacza postać ptasi śpiew; obecność ptaków daje błysk w testach Czujności. Działa tylko pod gołym niebem.
-- Trzy czary 1. kręgu: do wyboru.
+- **Wybrane czary 1. kręgu (3):**
+  - **Mowa zwierząt** – pozwala rozmawiać z ptakami i ssakami.
+  - **Opatrzenie** – przywraca żywej istocie 2k6 WT.
+  - **Błyskawica** – zadaje celowi 2k6 obrażeń; następnie losowy inny cel w odległości 2 m otrzymuje 2k4 obrażeń.
 - Księga czarów: należy do wyposażenia Eliaha.
 
 ## Elementy do dalszego ustalenia
 
-- Trzy czary 1. kręgu.
 - Poziomy umiejętności.
 - Weryfikacja współczynników dodatkowych i pozostałych wartości karty.
 - Wygląd i ewentualna przywara.
@@ -91,6 +93,7 @@ Wartości powstały z rzutów 4k6 (odrzucenie najniższej kości), a następnie 
 | 2026-12-04 | Rzut na wyposażenie maga: 2; zasoby: 6 racji żywności i 6 sztuk srebra. |
 | 2026-12-04 | Wybrano dwie dodatkowe specjalności dowolne: Czujność i Przekonywanie. |
 | 2026-12-04 | Wybrano trzy sztuczki magiczne animisty: Czyściwo, Kuchcik i Trele. |
+| 2026-12-04 | Wybrano trzy czary 1. kręgu: Mowa zwierząt, Opatrzenie i Błyskawica. |
 
 ## Umiejętności i specjalności
 
