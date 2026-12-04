@@ -75,10 +75,9 @@ Wybrany zestaw profesji Złodzieja: **zestaw 2 (wynik 3–4 na tabeli wyposażen
 | Wytrych (prosty) | 1 |
 | Pochodnia | 1 |
 | Hubka i krzesiwo | 1 zestaw |
-| Racje żywności | **k6 – liczba do ustalenia rzutem** |
-| Srebro | **k10 – liczba do ustalenia rzutem** |
+| Racje żywności | **5** |
+| Srebro | **10 srebrnych monet** |
 
-Rzuty na liczbę racji żywności i srebra pozostają do wykonania.
 
 ## Zaklęcia i cechy
 
@@ -122,4 +121,4 @@ Do uzupełnienia.
 | 2026-12-04 | Uzupełniono statystyki pochodne oraz osiem wybranych specjalności: Akrobacje, Noże, Skradanie, Uniki, Zwinne palce, Czujność, Języki obce i Kusze. |
 | 2026-12-04 | Zapisano podstawy i poziomy początkowe wybranych specjalności. |
 | 2026-12-04 | Wybrano zdolność heroiczną Cios w plecy. |
-| 2026-12-04 | Wybrano zestaw wyposażenia Złodzieja nr 2: nóż, prosty wytrych, pochodnia, hubka i krzesiwo; rzuty k6 na racje żywności i k10 na srebro oczekują na wykonanie. |
+| 2026-12-04 | Wybrano zestaw wyposażenia Złodzieja nr 2; gracz wykonał rzuty: 5 racji żywności i 10 srebrnych monet. |
