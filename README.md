@@ -1,4 +1,4 @@
-# D&D – wspólne archiwum kampanii
+# Dragonbane – wspólne archiwum kampanii
 
 Archiwum do prowadzenia wielu przygód w **Dungeons & Dragons 5e (edycja 2024)**.
 
