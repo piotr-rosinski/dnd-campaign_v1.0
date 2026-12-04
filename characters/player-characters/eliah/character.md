@@ -85,3 +85,17 @@ Wartości powstały z rzutów 4k6 (odrzucenie najniższej kości), a następnie 
 | 2026-12-04 | Ustalono młody wiek Eliaha oraz metodę losowania cech 4k6 z odrzuceniem najniższej kości. |
 | 2026-12-04 | Zapisano cechy końcowe: SIŁ 16, KON 10, ZRC 12, INT 15, DET 18, CHA 13. |
 | 2026-12-04 | Rzut na wyposażenie maga: 2; zasoby: 6 racji żywności i 6 sztuk srebra. |
+
+## Umiejętności i specjalności
+
+Sześć specjalności profesji (Mag — Animizm):
+- Animizm
+- Leczenie
+- Wiedza o bestiach
+- Kostury
+- Przetrwanie
+- Uniki
+
+Dwie dodatkowe specjalności dowolne:
+- Czujność
+- Przekonywanie
