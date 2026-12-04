@@ -47,8 +47,9 @@ Wartości powstały z rzutów 4k6 (odrzucenie najniższej kości), a następnie 
 ### Wiek i specjalności
 
 - Wiek: młody.
-- Ustalono 8 specjalności do wyboru zgodnie z przyjętą podczas tworzenia postaci procedurą.
-- Konkretne specjalności i poziomy umiejętności: jeszcze nieustalone.
+- Ustalono 6 specjalności profesji Maga (Animizm): Animizm, Leczenie, Wiedza o bestiach, Kostury, Przetrwanie i Uniki.
+- Pozostały 2 specjalności dowolne do wyboru.
+- Poziomy umiejętności: jeszcze nieustalone.
 
 ### Wyposażenie i zasoby
 
@@ -66,7 +67,7 @@ Wartości powstały z rzutów 4k6 (odrzucenie najniższej kości), a następnie 
 
 - Zdolność wrodzona elfa i zdolność heroiczna.
 - Współczynniki dodatkowe.
-- Osiem specjalności i poziomy umiejętności.
+- Dwie specjalności dowolne i poziomy umiejętności.
 - Czary i sztuczki animisty.
 - Pełna lista wyposażenia oraz obciążenie.
 - Wygląd i ewentualna przywara.
