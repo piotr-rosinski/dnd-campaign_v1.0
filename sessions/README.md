@@ -1,13 +1,7 @@
-# Dziennik sesji
+# Sesje
 
-Każda sesja ma osobny plik w formacie `session-NNN.md`.
-
-## Sesje
+Sesje zapisujemy wewnątrz katalogu konkretnej przygody: campaign/adventures/<id>/sessions/session-001.md. Dzięki temu historie różnych przygód są rozdzielone.
 
 - [Szablon sesji](TEMPLATE.md)
 
-## Zasady zapisu
-
-- Zapisujemy decyzje graczy, ważne rzuty, konsekwencje i odkrycia.
-- Oddzielamy wiedzę graczy od wiedzy postaci.
-- Nierozwiązane wątki przenosimy do `campaign/quests.md`.
+Po sesji aktualizuj kartę bohatera tylko wtedy, gdy zaszła trwała zmiana jego stanu. Oddzielaj wiedzę graczy od wiedzy postaci.
