@@ -78,7 +78,6 @@ Wybrany zestaw profesji Złodzieja: **zestaw 2 (wynik 3–4 na tabeli wyposażen
 | Racje żywności | **5** |
 | Srebro | **10 srebrnych monet** |
 
-
 ## Zaklęcia i cechy
 
 Nie dotyczy na obecnym etapie tworzenia Złodzieja; do uzupełnienia, jeśli zasady postaci będą tego wymagać.
@@ -107,6 +106,10 @@ W przeszłości Terbek miał dawnego przyjaciela z ulicy, który uratował mu ż
 - **Stary nóż:** Wysłużona pamiątka z ulicznego życia. Towarzyszy Terbekowi od dawna.
 - **Talizman:** Niewielki przedmiot, który Terbek nosi przy sobie, choć nie pamięta, skąd go ma.
 
+## Pamiątka
+
+- **Tajemniczy talizman:** Terbek wybiera noszony przy sobie talizman jako swoją pamiątkę. Ma dla niego wielką wartość sentymentalną, choć nie pamięta jego pochodzenia. Zgodnie z zasadami pamiątka nie ma praktycznych zastosowań.
+
 ## Udział w przygodach
 
 Do uzupełnienia.
@@ -122,3 +125,4 @@ Do uzupełnienia.
 | 2026-12-04 | Zapisano podstawy i poziomy początkowe wybranych specjalności. |
 | 2026-12-04 | Wybrano zdolność heroiczną Cios w plecy. |
 | 2026-12-04 | Wybrano zestaw wyposażenia Złodzieja nr 2; gracz wykonał rzuty: 5 racji żywności i 10 srebrnych monet. |
+| 2026-12-04 | Wybrano tajemniczy talizman jako pamiątkę Terbeka. |
