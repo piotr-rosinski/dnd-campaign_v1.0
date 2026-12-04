@@ -47,8 +47,8 @@ Wartości powstały z rzutów 4k6 (odrzucenie najniższej kości), a następnie 
 ### Wiek i specjalności
 
 - Wiek: młody.
-- Ustalono 6 specjalności profesji Maga (Animizm): Animizm, Leczenie, Wiedza o bestiach, Kostury, Przetrwanie i Uniki.
-- Pozostały 2 specjalności dowolne do wyboru.
+- Sześć specjalności profesji Maga (Animizm): Animizm, Leczenie, Wiedza o bestiach, Kostury, Przetrwanie i Uniki.
+- Dwie dodatkowe specjalności dowolne: Czujność i Przekonywanie.
 - Poziomy umiejętności: jeszcze nieustalone.
 
 ### Wyposażenie i zasoby
@@ -56,21 +56,25 @@ Wartości powstały z rzutów 4k6 (odrzucenie najniższej kości), a następnie 
 - Wynik rzutu na wyposażenie maga: 2 (zestaw 1–2 z tabeli profesji Maga).
 - Żywność: 6 racji.
 - Srebro: 6 sztuk.
-- Szczegółową listę przedmiotów zestawu należy potwierdzić z tabelą wyposażenia na stronie profesji Maga.
+- Zestaw 1–2 obejmuje: kostur, kryształową kulę, księgę czarów, pochodnię, hubkę i krzesiwo, k6 racji żywności oraz k8 srebra. Wyniki konkretnych rzutów na żywność i srebro zostały ustalone jako 6 racji i 6 sztuk srebra.
 
 ### Magia
 
 - Szkoła magii: Animizm.
-- Czary, sztuczki magiczne i pozostałe wartości mechaniczne: do ustalenia.
+- Wybrane sztuczki magiczne (3): Czyściwo, Kuchcik i Trele.
+  - **Czyściwo:** sprząta pomieszczenie, usuwa kurz i brud, a przedmioty trafiają na swoje miejsce.
+  - **Kuchcik:** natychmiast przygotowuje jedzenie; nie wymaga testu Przetrwania.
+  - **Trele:** przez jeden kwadrans otacza postać ptasi śpiew; obecność ptaków daje błysk w testach Czujności. Działa tylko pod gołym niebem.
+- Trzy czary 1. kręgu: do wyboru.
+- Księga czarów: należy do wyposażenia Eliaha.
 
 ## Elementy do dalszego ustalenia
 
-- Zdolność wrodzona elfa i zdolność heroiczna.
-- Współczynniki dodatkowe.
-- Dwie specjalności dowolne i poziomy umiejętności.
-- Czary i sztuczki animisty.
-- Pełna lista wyposażenia oraz obciążenie.
+- Trzy czary 1. kręgu.
+- Poziomy umiejętności.
+- Weryfikacja współczynników dodatkowych i pozostałych wartości karty.
 - Wygląd i ewentualna przywara.
+- Ostateczne obciążenie i uzupełnienie karty wyposażenia.
 
 ## Dziennik decyzji
 
@@ -85,6 +89,8 @@ Wartości powstały z rzutów 4k6 (odrzucenie najniższej kości), a następnie 
 | 2026-12-04 | Ustalono młody wiek Eliaha oraz metodę losowania cech 4k6 z odrzuceniem najniższej kości. |
 | 2026-12-04 | Zapisano cechy końcowe: SIŁ 16, KON 10, ZRC 12, INT 15, DET 18, CHA 13. |
 | 2026-12-04 | Rzut na wyposażenie maga: 2; zasoby: 6 racji żywności i 6 sztuk srebra. |
+| 2026-12-04 | Wybrano dwie dodatkowe specjalności dowolne: Czujność i Przekonywanie. |
+| 2026-12-04 | Wybrano trzy sztuczki magiczne animisty: Czyściwo, Kuchcik i Trele. |
 
 ## Umiejętności i specjalności
 
