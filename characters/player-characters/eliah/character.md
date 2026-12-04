@@ -1,50 +1,44 @@
-# Eliah – karta bohatera
+# Eliah – karta bohatera (Dragonbane)
 
 - **ID:** eliah
 - **Gracz:** 1
-- **Gatunek:** Elf leśny
-- **Klasa:** Druid
-- **Podklasa:** Do ustalenia
-- **Poziom:** 1
-- **Tło:** Do ustalenia
-- **Koncepcja:** Wędrowiec dzikiej natury
-- **Archetyp / rola:** Strażnik pradawnego lasu
+- **Ród:** Elf
+- **Płeć:** Mężczyzna
+- **Profesja:** Mag
+- **Szkoła magii:** Animizm
 - **Status:** Karta robocza – etap tworzenia postaci
 
-## Atrybuty i statystyki
+## Koncepcja i rola
 
-Do uzupełnienia podczas mechanicznego tworzenia postaci.
+Eliah jest strażnikiem pradawnego lasu. Jego więź z puszczą obejmuje nie tylko jej rośliny i zwierzęta, lecz także duchową stronę natury.
 
-## Umiejętności, biegłości i wyposażenie
+## Pochodzenie wiedzy o animizmie
 
-Do uzupełnienia.
+Eliah czerpie wiedzę o animizmie z dziedzictwa swojego rodu. Jego rodzina od pokoleń strzegła leśnych tajemnic, a wiedza o duchach i siłach natury była przekazywana w rodzinie.
 
-## Zaklęcia i cechy
-
-Do uzupełnienia zgodnie z D&D 5e (2024).
-
-## Osobowość i motywacje
-
-Eliah jest strażnikiem pradawnego lasu. Jest związany z naturą i jej równowagą. Szczegóły osobowości, ideałów, więzi i słabości pozostają do ustalenia.
-
-## Historia bohatera
+## Historia
 
 Eliah pochodzi z pradawnej puszczy, której drzewa pamiętały czasy sprzed powstania ludzkich królestw. Jego lud przez pokolenia strzegł świętych gajów, źródeł i tajemnic natury.
 
-Pewnego dnia las został dotknięty tajemniczą klątwą. Drzewa zaczęły obumierać, strumienie wysychać, zwierzęta uciekać lub zachowywać się nienaturalnie, a dawna magia puszczy gasła. Eliah nie zdołał powstrzymać katastrofy i stał się jednym z ostatnich strażników tego miejsca.
+Las powoli obumierał z powodu tajemniczej, mrocznej magii. Eliah jest ostatnim strażnikiem pradawnego lasu.
 
-Teraz wędruje po świecie, szukając źródła mrocznej magii oraz sposobu na ocalenie tego, co pozostało z jego dziedzictwa.
+## Główny cel
 
-**Główny cel:** odkryć źródło klątwy i przywrócić życie pradawnemu lasowi.
+Do dalszego ustalenia. Dotychczasowa koncepcja wiąże Eliaha z losem pradawnego lasu i tajemniczą magią, która doprowadziła do jego obumierania.
 
-**Nieustalone tajemnice:** kto lub co rzuciło klątwę; co Eliah stracił podczas katastrofy; czy ktokolwiek z mieszkańców lasu przetrwał.
+## Elementy do dalszego ustalenia
 
-## Udział w przygodach
+- Co stało się z pozostałymi członkami rodu Eliaha?
+- Dlaczego właśnie Eliah został ostatnim strażnikiem?
+- Co uważa za swój najważniejszy obowiązek?
+- Szczegóły osobowości, przywary, więzi i motywacji.
+- Wartości cech, umiejętności, zdolność wrodzona i heroiczna, czary oraz wyposażenie zgodnie z zasadami Dragonbane.
 
-Do uzupełnienia.
+## Dziennik decyzji
 
-## Dziennik trwałych zmian
-
-| Data / sesja | Zmiana |
+| Data | Decyzja |
 |---|---|
-| 2026-12-04 | Utworzono roboczą kartę na podstawie ustaleń podczas tworzenia postaci. |
+| 2026-12-04 | Ustalono, że Eliah jest elfem i mężczyzną. |
+| 2026-12-04 | Wybrano profesję Maga i szkołę magii Animizm. |
+| 2026-12-04 | Ustalono, że wiedzę o animizmie Eliah czerpie z dziedzictwa rodu, który od pokoleń strzegł leśnych tajemnic. |
+| 2026-12-04 | Potwierdzono koncepcję Eliaha jako strażnika pradawnego lasu, który obumiera z powodu tajemniczej, mrocznej magii. |
