@@ -49,7 +49,34 @@ Wartości powstały z rzutów 4k6 (odrzucenie najniższej kości), a następnie 
 - Wiek: młody.
 - Sześć specjalności profesji Maga (Animizm): Animizm, Leczenie, Wiedza o bestiach, Kostury, Przetrwanie i Uniki.
 - Dwie dodatkowe specjalności dowolne: Czujność i Przekonywanie.
-- Poziomy umiejętności: jeszcze nieustalone.
+
+### Poziomy umiejętności
+
+Zatwierdzone poziomy początkowe:
+
+| Umiejętność / specjalność | Cecha | Poziom |
+|---|---|---:|
+| Animizm | INT | 12 |
+| Leczenie | INT | 12 |
+| Wiedza o bestiach | INT | 12 |
+| Kostury | ZRC | 10 |
+| Przetrwanie | INT | 12 |
+| Uniki | ZRC | 10 |
+| Czujność | INT | 12 |
+| Przekonywanie | CHA | 12 |
+| Akrobacje | ZRC | 5 |
+| Blefowanie | CHA | 6 |
+| Jeździectwo | ZRC | 5 |
+| Języki obce | INT | 6 |
+| Mity i legendy | INT | 6 |
+| Pływanie | ZRC | 5 |
+| Polowanie | ZRC | 5 |
+| Rzemiosło | SIŁ | 7 |
+| Skradanie | ZRC | 5 |
+| Szukanie | INT | 6 |
+| Targowanie | CHA | 6 |
+| Występy | CHA | 6 |
+| Zwinne palce | ZRC | 5 |
 
 ### Wyposażenie i zasoby
 
@@ -73,7 +100,6 @@ Wartości powstały z rzutów 4k6 (odrzucenie najniższej kości), a następnie 
 
 ## Elementy do dalszego ustalenia
 
-- Poziomy umiejętności.
 - Weryfikacja współczynników dodatkowych i pozostałych wartości karty.
 - Wygląd i ewentualna przywara.
 - Ostateczne obciążenie i uzupełnienie karty wyposażenia.
@@ -94,17 +120,5 @@ Wartości powstały z rzutów 4k6 (odrzucenie najniższej kości), a następnie 
 | 2026-12-04 | Wybrano dwie dodatkowe specjalności dowolne: Czujność i Przekonywanie. |
 | 2026-12-04 | Wybrano trzy sztuczki magiczne animisty: Czyściwo, Kuchcik i Trele. |
 | 2026-12-04 | Wybrano trzy czary 1. kręgu: Mowa zwierząt, Opatrzenie i Błyskawica. |
+| 2026-12-04 | Zatwierdzono poziomy początkowe ośmiu specjalności oraz pozostałych umiejętności. |
 
-## Umiejętności i specjalności
-
-Sześć specjalności profesji (Mag — Animizm):
-- Animizm
-- Leczenie
-- Wiedza o bestiach
-- Kostury
-- Przetrwanie
-- Uniki
-
-Dwie dodatkowe specjalności dowolne:
-- Czujność
-- Przekonywanie
