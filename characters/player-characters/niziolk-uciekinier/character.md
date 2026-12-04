@@ -61,9 +61,24 @@ Pozostałe podstawy umiejętności wynikające z cech:
 - DET 11: **5**
 - CHA 10: **5**
 
-## Wyposażenie
+## Zdolność heroiczna
 
-Do uzupełnienia podczas dalszego tworzenia mechaniki postaci.
+- **Cios w plecy** – wybrana przez gracza. Szczegółowe działanie i koszt należy stosować zgodnie z opisem w podręczniku.
+
+## Wyposażenie początkowe
+
+Wybrany zestaw profesji Złodzieja: **zestaw 2 (wynik 3–4 na tabeli wyposażenia)**.
+
+| Przedmiot | Ilość / status |
+|---|---|
+| Nóż | 1 |
+| Wytrych (prosty) | 1 |
+| Pochodnia | 1 |
+| Hubka i krzesiwo | 1 zestaw |
+| Racje żywności | **k6 – liczba do ustalenia rzutem** |
+| Srebro | **k10 – liczba do ustalenia rzutem** |
+
+Rzuty na liczbę racji żywności i srebra pozostają do wykonania.
 
 ## Zaklęcia i cechy
 
@@ -106,3 +121,5 @@ Do uzupełnienia.
 | 2026-12-04 | Dodano cechy Terbeka w Dragonbane: SIŁ 13, KON 15, ZRC 16, INT 15, DET 11, CHA 10; uwzględniono modyfikacje wieku młodego (+1 KON, +1 ZRC). |
 | 2026-12-04 | Uzupełniono statystyki pochodne oraz osiem wybranych specjalności: Akrobacje, Noże, Skradanie, Uniki, Zwinne palce, Czujność, Języki obce i Kusze. |
 | 2026-12-04 | Zapisano podstawy i poziomy początkowe wybranych specjalności. |
+| 2026-12-04 | Wybrano zdolność heroiczną Cios w plecy. |
+| 2026-12-04 | Wybrano zestaw wyposażenia Złodzieja nr 2: nóż, prosty wytrych, pochodnia, hubka i krzesiwo; rzuty k6 na racje żywności i k10 na srebro oczekują na wykonanie. |
