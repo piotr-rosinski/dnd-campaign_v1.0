@@ -1,39 +1,54 @@
-# D&D – Archiwum kampanii
+# D&D – wspólne archiwum kampanii
 
-Archiwum kampanii prowadzonej w **Dungeons & Dragons 5. edycji (2024)**.
+Archiwum do prowadzenia wielu przygód w **Dungeons & Dragons 5e (edycja 2024)**.
 
-## Cel repozytorium
+## Główna koncepcja
+- **Bohater** to trwała karta postaci. Nie jest przypisany na stałe do jednej przygody.
+- **Drużyna** to zestaw bohaterów, którzy wspólnie grają w danym okresie. Ta sama drużyna może brać udział w wielu przygodach.
+- **Przygoda** to osobna historia z własnymi lokacjami, NPC, zadaniami i sesjami.
+- **Świat** i **zasady** są wspólne, chyba że dana przygoda jawnie wprowadza wyjątek.
 
-To jest główne, wersjonowane źródło informacji o kampanii: świecie, postaciach, zasadach, przygodach i przebiegu sesji.
+Nie kopiujemy kart postaci między przygodami. W pliku drużyny zapisujemy identyfikatory bohaterów, którzy biorą udział w danej historii.
 
-## Struktura
+## Struktura repozytorium
+\`\`\`text
+campaign/
+  world/                 # wspólny świat, regiony, historia i lore
+  adventures/             # niezależne przygody
+    _TEMPLATE/            # szablon nowej przygody
+parties/                  # składy drużyn
+characters/
+  player-characters/      # bohaterowie graczy – po jednym katalogu na bohatera
+  npcs/                   # wspólne NPC; NPC przygody zapisujemy przy tej przygodzie
+sessions/                 # wspólne szablony i indeks sesji
+rules/                    # zasady D&D 2024 i ustalenia stołu
+templates/                # szablony bohatera, drużyny i przygody
+assets/                   # mapy, ilustracje i handouty
+\`\`\`
 
-- `campaign/` – świat, fabuła, lokacje, zadania i ważne wydarzenia
-- `characters/` – bohaterowie graczy i postacie niezależne
-- `sessions/` – notatki z kolejnych sesji
-- `rules/` – ustalenia i skróty zasad D&D 2024
-- `assets/` – mapy i materiały graficzne
+## Jak zacząć nową przygodę?
+1. Skopiuj \`campaign/adventures/_TEMPLATE/\` do nowego katalogu, np. \`campaign/adventures/001-zaginiona-kopalnia/\`.
+2. Utwórz lub wybierz drużynę w \`parties/\` i wpisz w niej identyfikatory bohaterów.
+3. Uzupełnij plik \`adventure.md\` oraz notatki pierwszej sesji.
+4. Po sesji zapisz jej przebieg w katalogu danej przygody.
+5. Trwałe zmiany bohaterów aktualizuj w ich kartach – nie twórz kopii kart w przygodzie.
 
-## Zasady prowadzenia archiwum
+## Jak dodać bohatera?
+Skopiuj \`templates/character.md\` do \`characters/player-characters/<id-bohatera>/character.md\`. Nadaj bohaterowi unikalny identyfikator, np. \`bore\`, \`lyra\`. Następnie dodaj ten identyfikator do pliku odpowiedniej drużyny.
 
-1. Po każdej sesji uzupełniamy notatkę w `sessions/`.
-2. Istotne, trwałe zmiany przenosimy do odpowiednich plików w `campaign/` i `characters/`.
-3. Nie dopisujemy niepotwierdzonych przypuszczeń jako faktów — oznaczamy je jako plotki, tropy lub hipotezy.
-4. Zasady mechaniczne opieramy na D&D 5e, edycja 2024. W razie wątpliwości zapisujemy źródło i interpretację.
-
-## Status kampanii
-
-- System: Dungeons & Dragons 5e (2024)
-- Etap: przygotowanie postaci / początek kampanii
-- Bohater: Bore (szczegóły do uzupełnienia)
-- Numer ostatniej zarchiwizowanej sesji: 0
+## Zasady archiwizacji
+- Fakty, plotki i hipotezy oznaczamy osobno.
+- Nie przenosimy automatycznie wydarzeń z jednej przygody do drugiej.
+- Bohater zachowuje ciągłość między przygodami tylko wtedy, gdy zdecydujemy, że to ta sama postać i ustalimy jej stan na początku kolejnej historii.
+- Każda przygoda może mieć własny punkt startowy, poziom postaci i zasady przejścia.
+- Zasady mechaniczne opieramy na D&D 5e 2024; przy niejasnościach zapisujemy źródło i decyzję MG.
 
 ## Indeks
-
-- [Świat kampanii](campaign/world.md)
-- [Główna historia](campaign/story.md)
-- [Zadania](campaign/quests.md)
-- [Bohaterowie](characters/README.md)
-- [Postacie niezależne](characters/npcs.md)
-- [Sesje](sessions/README.md)
-- [Zasady i ustalenia](rules/dnd-2024.md)
+- [Wspólny świat](campaign/world/README.md)
+- [Przygody](campaign/adventures/README.md)
+- [Drużyny](parties/README.md)
+- [Bohaterowie graczy](characters/README.md)
+- [NPC](characters/npcs/README.md)
+- [Sesje i szablony](sessions/README.md)
+- [Zasady D&D 2024](rules/dnd-2024.md)
+- [Szablony](templates/README.md)
