@@ -18,7 +18,7 @@ Wypełniaj po zatwierdzeniu pełnych kart. Nie zgaduj i nie przepisuj niepotwier
 |---|---|---|---|---|---|---|
 | Eliah | DO UZUPEŁNIENIA | DO UZUPEŁNIENIA | DO UZUPEŁNIENIA | DO UZUPEŁNIENIA | Kostur — sprawdzić kartę | Animizm, Leczenie, Wiedza o bestiach, Czujność, Przekonywanie |
 | Boreched | DO UZUPEŁNIENIA | DO UZUPEŁNIENIA | DO UZUPEŁNIENIA | DO UZUPEŁNIENIA | DO UZUPEŁNIENIA | DO UZUPEŁNIENIA |
-| Terbek | 15 / aktualna DO UZUPEŁNIENIA | 11 / aktualna DO UZUPEŁNIENIA | 12 m/rundę | DO UZUPEŁNIENIA | Nóż; Kusze — konkretna broń do potwierdzenia | Akrobacje 14, Noże 14, Skradanie 14, Uniki 14, Zwinne palce 14, Czujność 12, Języki obce 12, Kusze 14 |
+| Terbek | 15 / aktualna DO UZUPEŁNIENIA | 11 / aktualna DO UZUPEŁNIENIA | 12 m/rundę | DO UZUPEŁNIENIA | Nóż (1); kusza — brak potwierdzenia w wyposażeniu | ZRC 16; Akrobacje 14, Noże 14, Skradanie 14, Uniki 14, Zwinne palce 14, Czujność 12, Języki obce 12, Kusze 14 |
 
 ## Ważne informacje fabularne drużyny
 
