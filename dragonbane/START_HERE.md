@@ -1,0 +1,45 @@
+# DRAGONBANE — START HERE
+
+> Dokument operacyjny projektu. System: **Dragonbane** (polskie wydanie Black Monk, podręcznik „Zasady”, wydruk drugi: marzec 2026). Nie stosować zasad D&D 5e do tej kampanii.
+
+## Jak korzystać z archiwum
+
+1. **Zacznij tutaj** przed prowadzeniem sesji.
+2. Przeczytaj `ZASADY_SZYBKI_DOSTEP.md` — skrót mechaniki.
+3. Sprawdź `DRUZYNA.md` — skrót postaci graczy; pełne karty są w `../characters/player-characters/`.
+4. Sprawdź `NPC_INDEX.md` — szybki spis postaci niezależnych; pełne profile zapisujemy osobno.
+5. Sprawdź `STAN_KAMPANII.md` — aktualny stan, fakty, aktywne wątki i punkt wznowienia.
+6. Po sesji uzupełnij `STAN_KAMPANII.md`, dodaj zapis w `../sessions/` i zaktualizuj właściwe karty.
+
+## Mapa plików Dragonbane
+
+- [Skrót zasad dla MG](ZASADY_SZYBKI_DOSTEP.md)
+- [Drużyna — skrót mechaniczny](DRUZYNA.md)
+- [Indeks NPC](NPC_INDEX.md)
+- [Stan kampanii](STAN_KAMPANII.md)
+- [Procedura prowadzenia i zapisu sesji](PROCEDURA_SESJI.md)
+- [Szablon pełnego NPC](templates/NPC_TEMPLATE.md)
+- [Szablon sesji](templates/SESSION_TEMPLATE.md)
+
+## Gdzie są pełne dane?
+
+- Bohaterowie: `../characters/player-characters/<id>/character.md`
+- Wspólny rejestr NPC (starszy): `../characters/npcs.md`
+- NPC wspólni dla świata: `../characters/npcs/`
+- Historia i świat (starsze notatki): `../campaign/story.md`, `../campaign/world.md`, `../campaign/quests.md`
+- Sesje: `../sessions/`
+- Oryginalny podręcznik zasad: plik PDF dostarczony w projekcie, nie kopiować jego treści w całości do repozytorium.
+
+## Zasady porządku danych
+
+- GitHub jest trwałym archiwum kampanii. W razie rozbieżności najpierw sprawdź najnowszy plik w repozytorium.
+- Ten katalog dotyczy Dragonbane. Głównego README repozytorium nie zmieniamy, ponieważ opisuje ono również wcześniejszą strukturę D&D 5e.
+- Nie duplikuj pełnych kart bohaterów ani profili NPC w indeksach. Indeksy zawierają wyłącznie informacje potrzebne przy stole i linki do szczegółów.
+- Odróżniaj: **FAKT** (potwierdzony), **PLOTKA** (informacja zasłyszana), **HIPOTEZA** (wniosek MG/graczy), **TAJEMNICA MG** (nieujawniona graczom).
+- Nie dopisuj bohaterom wiedzy, której nie zdobyli w grze.
+- Nie wymyślaj wartości mechanicznych. Jeśli czegoś brakuje, oznacz `DO USTALENIA` i sprawdź podręcznik.
+- Przy cytowaniu zasad podawaj numer strony polskiego podręcznika.
+
+## Stan dokumentacji
+
+Stan początkowy: 2026-12-04. Skrót zasad opracowano na podstawie dostarczonego podręcznika Dragonbane „Zasady”. Nie jest zamiennikiem podręcznika, zwłaszcza przy wyjątkach, czarach, potworach i szczegółach ekwipunku.
